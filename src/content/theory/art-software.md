@@ -116,6 +116,7 @@ This is a somewhat complete collection of all the software commonly used by prof
 - [**Kuadro**](http://www.kruelgames.com/tools/kuadro/)
 - [**RefCanvas**](https://refcanvas.com/) (For iOS & Android devices)
 - [**DroidRef**](https://github.com/Ruin0x11/DroidRef)(For Android devices)
+- [**Drawside**](https://drawside.neonmosslabs.com/) _(Floating reference images for Android tablets; paid)_
 - [**BeeRef**](https://github.com/rbreu/beeref)
 
 ## Color Palette Creators
